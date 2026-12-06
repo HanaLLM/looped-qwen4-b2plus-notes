@@ -1,0 +1,1787 @@
+[
+  {
+    "qid": "qa_easy_s_00",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "What is the chemical symbol for gold?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "Au"
+  },
+  {
+    "qid": "qa_easy_s_01",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "What is the capital city of Australia?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "Canberra"
+  },
+  {
+    "qid": "qa_easy_s_02",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "How many bits are in one byte?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "8"
+  },
+  {
+    "qid": "qa_easy_s_03",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "Which planet in our solar system is closest to the Sun?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "Mercury"
+  },
+  {
+    "qid": "qa_easy_s_04",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "What is the atomic number of carbon?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "6"
+  },
+  {
+    "qid": "qa_easy_s_05",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "In which year did World War II end?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "1945"
+  },
+  {
+    "qid": "qa_easy_s_06",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "What is the SI unit of electrical resistance? Answer with the unit name in English.\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "ohm"
+  },
+  {
+    "qid": "qa_easy_s_07",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "What is the largest ocean on Earth?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "Pacific"
+  },
+  {
+    "qid": "qa_easy_s_08",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "What is the square root of 144?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "12"
+  },
+  {
+    "qid": "qa_easy_s_09",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "What is the boiling point of water at standard atmospheric pressure in degrees Celsius?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "100"
+  },
+  {
+    "qid": "qa_easy_s_10",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "Which programming language was created by Guido van Rossum?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "Python"
+  },
+  {
+    "qid": "qa_easy_s_11",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "What is the chemical formula of table salt (sodium chloride)?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "NaCl"
+  },
+  {
+    "qid": "qa_easy_s_12",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "How many continents are there on Earth according to the standard seven-continent model?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "7"
+  },
+  {
+    "qid": "qa_easy_s_13",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "What is the tallest mountain above sea level on Earth? Answer with the common English name (one word).\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "Everest"
+  },
+  {
+    "qid": "qa_easy_s_14",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "What is the HTTP status code for 'Not Found'?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "404"
+  },
+  {
+    "qid": "qa_easy_s_15",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "Which gas makes up approximately 78% of Earth's atmosphere?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "nitrogen"
+  },
+  {
+    "qid": "qa_easy_s_16",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "How many sides does a regular hexagon have?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "6"
+  },
+  {
+    "qid": "qa_easy_s_17",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "What is the currency of Japan? Answer in English (one word).\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "yen"
+  },
+  {
+    "qid": "qa_easy_s_18",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "In binary, what is the decimal value of 1010?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "10"
+  },
+  {
+    "qid": "qa_easy_s_19",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "What is the standard TCP port number for HTTPS?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "443"
+  },
+  {
+    "qid": "qa_easy_l_00",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "During the annual library inventory in Kyoto, staff counted 4,280 fiction volumes on the second floor, 3,150 history volumes in the east wing, and 1,920 science reference manuals in the basement archive. The head librarian noted that only the basement archive required humidity control upgrades this quarter. According to the report, how many science reference manuals were counted in the basement archive?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "1920"
+  },
+  {
+    "qid": "qa_easy_l_01",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "A regional commuter rail line connects five stations in order: Harborview, Maple Street, Central Park, Oakridge, and Summit Terminal. Express trains stop only at Harborview, Central Park, and Summit Terminal, whereas local trains stop at all five stations. The fare between any two adjacent express stops is 320 yen. Which station is the middle stop for express trains?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "Central Park"
+  },
+  {
+    "qid": "qa_easy_l_02",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "In a software deployment pipeline, commit a7f3c9 passed unit tests in 42 seconds, integration tests in 118 seconds, and static analysis in 19 seconds. Release manager Kenji tagged the build as v2.4.1 before promoting it to staging, while commit b9e1d2 was held back due to a flaky database migration. What release tag was assigned to commit a7f3c9?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "v2.4.1"
+  },
+  {
+    "qid": "qa_easy_l_03",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "A botanical survey of Mount Takao recorded 14 species of ferns along Trail 1, 22 species of ferns along Trail 4, and 9 species of orchids near the summit observatory. Researchers spent three weeks in May photographing leaf morphology and collecting soil pH measurements. How many species of ferns were recorded along Trail 4?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "22"
+  },
+  {
+    "qid": "qa_easy_l_04",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "The Horizon Observatory operates three optical telescopes named Vega-1, Vega-2, and Lyra-A. Vega-1 has a primary mirror diameter of 2.4 meters, Vega-2 has a diameter of 3.6 meters, and Lyra-A is a 1.8-meter wide-field survey instrument dedicated to near-Earth asteroids. Which telescope is dedicated to near-Earth asteroids?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "Lyra-A"
+  },
+  {
+    "qid": "qa_easy_l_05",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "At the 2024 robotics expo in Nagoya, Team Kuroshio demonstrated a quadruped walker weighing 18.5 kg, Team Sakura presented a dual-arm sorting robot weighing 42.0 kg, and Team Fuji showcased an autonomous drone weighing 3.2 kg. The judges awarded the energy-efficiency prize to Team Kuroshio for achieving 4 hours of continuous operation on a single battery pack. Which team won the energy-efficiency prize?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "Team Kuroshio"
+  },
+  {
+    "qid": "qa_easy_l_06",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "A clinical laboratory processes blood chemistry panels on three analyzers: Alpha, Beta, and Gamma. On Tuesday morning, Alpha calibrated at 07:15, Beta calibrated at 07:30, and Gamma underwent scheduled lamp replacement until 09:00. All urgent emergency-room samples between 07:30 and 09:00 were routed to Beta. Which analyzer handled urgent emergency-room samples at 08:15?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "Beta"
+  },
+  {
+    "qid": "qa_easy_l_07",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "The municipal water authority monitors four reservoirs: North Basin (capacity 12 million cubic meters), West Valley (capacity 8 million), Cedar Dam (capacity 19 million), and Pine Creek (capacity 5 million). Following heavy autumn rainfall, Cedar Dam reached 92% of its capacity while West Valley remained at 74%. What is the capacity of Cedar Dam in millions of cubic meters?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "19"
+  },
+  {
+    "qid": "qa_easy_l_08",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "In a museum exhibition on Edo-period cartography, Gallery A displays woodblock maps from 1680 to 1740, Gallery B displays coastal survey charts by Ino Tadataka from 1800 to 1821, and Gallery C displays restored surveying instruments including brass compasses and chains. Visitors enter through Gallery A and exit past the gift shop next to Gallery C. Which gallery displays the coastal survey charts by Ino Tadataka?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "Gallery B"
+  },
+  {
+    "qid": "qa_easy_l_09",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "A cloud storage cluster stores backups across three availability zones: ap-northeast-1a, ap-northeast-1c, and ap-northeast-1d. Daily snapshots are retained for 14 days, weekly snapshots for 8 weeks, and monthly archival snapshots for 36 months. Encryption uses AES-256-GCM with keys rotated every 90 days. How many days are daily snapshots retained?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "14"
+  },
+  {
+    "qid": "qa_easy_l_10",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "Three cargo vessels docked at Yokohama Port on Friday: MV Pacific Star carrying 1,400 containers of electronics, MV Northern Wind carrying 950 containers of automotive parts, and MV Coral Bay carrying 2,100 containers of agricultural machinery. Customs clearance for MV Coral Bay was completed at 16:40. How many containers were carried by MV Northern Wind?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "950"
+  },
+  {
+    "qid": "qa_easy_l_11",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "A university computer science department offers four core tracks: Systems, Theory, Machine Learning, and Security. Students must complete at least 12 credits in their chosen track, 6 credits in mathematics, and a 4-credit capstone project in their final year. Professor Sato advises the Systems track, while Professor Lin advises the Theory track. Who advises the Theory track? Answer with the surname only.\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "Lin"
+  },
+  {
+    "qid": "qa_easy_l_12",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "An electric vehicle battery pack consists of 16 modules arranged in two layers of 8 modules each. Each module contains 24 cylindrical cells with a nominal voltage of 3.6 V per cell. The thermal management system circulates glycol coolant at a flow rate of 12 liters per minute under peak load. How many modules are in each layer?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "8"
+  },
+  {
+    "qid": "qa_easy_l_13",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "In a culinary competition, Chef Morales prepared roasted duck with cherry glaze, Chef Takahashi prepared seared mackerel with yuzu kosho, and Chef Rossi prepared wild mushroom risotto with aged parmesan. The tasting panel evaluated plating, aroma, and texture on a 100-point scale, giving Chef Takahashi the highest score of 94 points. What score did Chef Takahashi receive?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "94"
+  },
+  {
+    "qid": "qa_easy_l_14",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "A meteorological station on Hokkaido logged daily minimum temperatures for four consecutive days in January: -8 C on Monday, -12 C on Tuesday, -15 C on Wednesday, and -9 C on Thursday. Wind speeds peaked at 48 km/h on Tuesday afternoon during a brief snow squall. On which day was the lowest minimum temperature recorded?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "Wednesday"
+  },
+  {
+    "qid": "qa_easy_l_15",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "The Orion Publishing House released four technical handbooks in 2025: 'Modern Compilers' (ISBN ending 4102), 'Distributed Storage' (ISBN ending 4189), 'Numerical Optimization' (ISBN ending 4255), and 'GPU Kernel Design' (ISBN ending 4311). The second printing of 'GPU Kernel Design' added an appendix on tensor cores. What are the last four digits of the ISBN for 'Numerical Optimization'?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "4255"
+  },
+  {
+    "qid": "qa_easy_l_16",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "A renewable energy microgrid combines a 450 kW solar array, a 300 kW wind turbine, and a 1,200 kWh lithium iron phosphate battery bank. During a grid outage on Sunday evening, the battery bank supplied the community center's 150 kW load without interruption. What is the rated power of the solar array in kW?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "450"
+  },
+  {
+    "qid": "qa_easy_l_17",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "In a linguistics study of 120 bilingual speakers, Group 1 (45 participants) acquired their second language before age 6, Group 2 (38 participants) between ages 6 and 12, and Group 3 (37 participants) after age 12. All participants completed a 30-minute auditory discrimination task in a soundproof booth. How many participants were in Group 2?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "38"
+  },
+  {
+    "qid": "qa_easy_l_18",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "An archaeological dig near Nara uncovered 18 intact ceramic bowls, 7 bronze mirrors, and 31 iron arrowheads from Stratum IV, dated via radiocarbon analysis to approximately 350 CE. The bronze mirrors were transferred to the prefectural conservation lab for X-ray fluorescence imaging. How many bronze mirrors were uncovered from Stratum IV?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "7"
+  },
+  {
+    "qid": "qa_easy_l_19",
+    "domain": "qa_easy",
+    "tier": "easy",
+    "grade_type": "exact_str",
+    "prompt": "A marathon training plan spans 16 weeks, culminating in a 42.2 km race. Peak weekly mileage occurs in Week 13 at 84 km, followed by a three-week taper dropping to 62 km in Week 14, 44 km in Week 15, and 26 km in race week. In which week does peak weekly mileage occur? Answer with the week number only.\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "13"
+  },
+  {
+    "qid": "math_easy_s_00",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "Compute 37 * 24.\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "888"
+  },
+  {
+    "qid": "math_easy_s_01",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "Compute 1024 - 389 + 145.\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "780"
+  },
+  {
+    "qid": "math_easy_s_02",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "Solve for x: 5x - 17 = 48.\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "13"
+  },
+  {
+    "qid": "math_easy_s_03",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "What is 15% of 480?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "72"
+  },
+  {
+    "qid": "math_easy_s_04",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "Compute the greatest common divisor of 84 and 126.\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "42"
+  },
+  {
+    "qid": "math_easy_s_05",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "Compute the least common multiple of 18 and 24.\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "72"
+  },
+  {
+    "qid": "math_easy_s_06",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "What is the area of a triangle with base 14 and height 9?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "63"
+  },
+  {
+    "qid": "math_easy_s_07",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "What is the sum of the first 20 positive integers?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "210"
+  },
+  {
+    "qid": "math_easy_s_08",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "Compute 2^10 + 3^4.\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "1105"
+  },
+  {
+    "qid": "math_easy_s_09",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "If 3x + 2y = 26 and y = 4, what is x?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "6"
+  },
+  {
+    "qid": "math_easy_s_10",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "How many minutes are in 7.5 hours?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "450"
+  },
+  {
+    "qid": "math_easy_s_11",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "A rectangle has perimeter 54 and width 11. What is its length?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "16"
+  },
+  {
+    "qid": "math_easy_s_12",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "What is the remainder when 257 is divided by 13?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "10"
+  },
+  {
+    "qid": "math_easy_s_13",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "Compute (19 + 23) * (15 - 8).\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "294"
+  },
+  {
+    "qid": "math_easy_s_14",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "What is the average (arithmetic mean) of 14, 22, 31, 45, and 53?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "33"
+  },
+  {
+    "qid": "math_easy_s_15",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "Convert 3.25 kilometers into meters.\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "3250"
+  },
+  {
+    "qid": "math_easy_s_16",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "If a car travels at a constant speed of 72 km/h for 2.5 hours, how many kilometers does it cover?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "180"
+  },
+  {
+    "qid": "math_easy_s_17",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "How many positive divisors does 36 have?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "9"
+  },
+  {
+    "qid": "math_easy_s_18",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "Compute 7! / 5!.\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "42"
+  },
+  {
+    "qid": "math_easy_s_19",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "What is the value of 4^3 - 3^3?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "37"
+  },
+  {
+    "qid": "math_easy_l_00",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "A bakery prepares morning batches of croissants and muffins for a local cafe. On Wednesday, they baked 14 trays of croissants with 12 croissants per tray and 9 trays of muffins with 8 muffins per tray. Before noon, customers purchased 195 pastries in total. How many pastries remained unsold at noon?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "45"
+  },
+  {
+    "qid": "math_easy_l_01",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "A bookstore is running a weekend promotion on paperback novels and hardcover biographies. Paperbacks are priced at 12 dollars each and hardcovers at 25 dollars each. Elena buys 6 paperbacks and 4 hardcovers, and she applies a 20-dollar loyalty coupon at checkout. How many dollars does Elena pay in total?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "152"
+  },
+  {
+    "qid": "math_easy_l_02",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "A small orchard harvested 840 apples across three fields on Saturday morning. After sorting, 60 bruised apples were set aside for cider, and the remaining good apples were packed evenly into boxes holding 15 apples each. How many full boxes of good apples were packed?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "52"
+  },
+  {
+    "qid": "math_easy_l_03",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "Two cyclists start from the same park entrance and ride in opposite directions along a straight lakeside path. Cyclist A maintains a steady pace of 18 km/h and Cyclist B rides at 22 km/h. After 3 hours of uninterrupted riding, what is the distance between them in kilometers?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "120"
+  },
+  {
+    "qid": "math_easy_l_04",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "A conference center has a main auditorium with 28 rows of 24 seats each, plus a balcony section with 6 rows of 18 seats each. For the keynote address, 715 attendees are seated. How many empty seats remain in the auditorium and balcony combined?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "65"
+  },
+  {
+    "qid": "math_easy_l_05",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "A water tank initially holds 1,250 liters of rainwater collected for garden irrigation. A pump fills the tank at 45 liters per minute for 18 minutes while an outlet valve simultaneously drains water at 20 liters per minute for the same 18 minutes. How many liters of water are in the tank after 18 minutes?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "1700"
+  },
+  {
+    "qid": "math_easy_l_06",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "A print shop charges a flat setup fee of 35 dollars plus 4 dollars per poster for orders of custom event posters. A student club has a budget of 275 dollars and spends the entire budget on one order of posters. How many posters does the student club receive?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "60"
+  },
+  {
+    "qid": "math_easy_l_07",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "Three friends—Aoi, Ren, and Sora—pool their money to buy a board game collection. Aoi contributes 42 dollars, Ren contributes twice as much as Aoi, and Sora contributes 15 dollars less than Ren. How many dollars do the three friends contribute altogether?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "195"
+  },
+  {
+    "qid": "math_easy_l_08",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "A rectangular community garden measures 34 meters in length and 18 meters in width. The organizers install a 2-meter-wide wooden deck along the inside of one 34-meter side (covering a 34 m by 2 m strip) and plant vegetables in the rest of the garden. What is the area of the vegetable-planting region in square meters?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "544"
+  },
+  {
+    "qid": "math_easy_l_09",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "A courier van departs its depot with 320 packages to deliver across four districts. In District 1 it delivers 25% of the packages, in District 2 it delivers 95 packages, and in District 3 it delivers 78 packages. How many packages remain for District 4?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "67"
+  },
+  {
+    "qid": "math_easy_l_10",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "A server rack houses 12 identical compute nodes, each drawing 380 watts under load, along with two network switches drawing 110 watts each. If the rack runs continuously at this power draw for 5 hours, how many watt-hours of electrical energy does the rack consume?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "23900"
+  },
+  {
+    "qid": "math_easy_l_11",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "A language school enrolls 180 students for the spring term. Exactly 40% of the students sign up for Japanese, 35% sign up for Spanish, and the remaining students sign up for French, with each student choosing exactly one language. How many students sign up for French?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "45"
+  },
+  {
+    "qid": "math_easy_l_12",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "During a charity walkathon, Marcus walks 6.5 km on Day 1, 8.0 km on Day 2, 7.5 km on Day 3, and 10.0 km on Day 4. Sponsors pledge 15 dollars for every kilometer he completes. How many dollars in total do sponsors pledge for Marcus?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "480"
+  },
+  {
+    "qid": "math_easy_l_13",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "A factory assembly line produces 145 widgets per hour during an 8-hour day shift and 120 widgets per hour during a 6-hour evening shift. Quality control rejects 28 widgets from the combined daily output. How many approved widgets are produced in one day?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "1852"
+  },
+  {
+    "qid": "math_easy_l_14",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "A train leaves Station Alpha at 08:15 and arrives at Station Beta at 11:45 on the same morning, making no intermediate stops. The track distance between the two stations is 420 kilometers. What is the train's average speed in km/h?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "120"
+  },
+  {
+    "qid": "math_easy_l_15",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "A photographer prints 24 large photographs at 9 dollars each and 60 small photographs at 2 dollars each for a gallery show. The framing studio offers a 10% discount on the total bill. How many dollars is the final discounted bill?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "302"
+  },
+  {
+    "qid": "math_easy_l_16",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "A cylindrical storage silo is filled using grain sacks weighing 50 kg each. On Monday, workers empty 64 sacks into the silo; on Tuesday, they empty 48 sacks; and on Wednesday, they withdraw 1,350 kg of grain for milling. How many kilograms of grain remain in the silo?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "4250"
+  },
+  {
+    "qid": "math_easy_l_17",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "A museum sells adult tickets for 18 dollars and child tickets for 10 dollars. On Sunday afternoon, a school group purchases 12 adult tickets and 45 child tickets. If they hand the cashier 700 dollars in cash, how many dollars in change should they receive?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "34"
+  },
+  {
+    "qid": "math_easy_l_18",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "A carpenter cuts a 480-centimeter wooden plank into equal shelves of length 55 centimeters each, making as many full shelves as possible. How many centimeters of wood are left over as scrap?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "40"
+  },
+  {
+    "qid": "math_easy_l_19",
+    "domain": "math_easy",
+    "tier": "easy",
+    "grade_type": "exact_num",
+    "prompt": "A subscription streaming service has 3,600 monthly members at the start of the year. During the first quarter, 540 new members join and 210 existing members cancel. What is the net number of members at the end of the first quarter?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "3930"
+  },
+  {
+    "qid": "code_easy_00",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "is_palindrome",
+    "prompt": "Write a Python function `is_palindrome(s: str) -> bool` that returns True if `s` reads the same forwards and backwards (ignoring case and non-alphanumeric characters), and False otherwise.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert is_palindrome('A man, a plan, a canal: Panama') is True\nassert is_palindrome('race a car') is False\nassert is_palindrome('') is True\nassert is_palindrome('0P') is False"
+  },
+  {
+    "qid": "code_easy_01",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "fizzbuzz",
+    "prompt": "Write a Python function `fizzbuzz(n: int) -> list[str]` returning a list of strings from 1 to n where multiples of 3 are 'Fizz', multiples of 5 are 'Buzz', multiples of both are 'FizzBuzz', and other numbers are their decimal string.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert fizzbuzz(5) == ['1','2','Fizz','4','Buzz']\nassert fizzbuzz(15)[-1] == 'FizzBuzz'\nassert fizzbuzz(0) == []"
+  },
+  {
+    "qid": "code_easy_02",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "two_sum",
+    "prompt": "Write a Python function `two_sum(nums: list[int], target: int) -> list[int]` returning the sorted 0-based indices `[i, j]` (`i < j`) of the unique pair whose sum equals `target`.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert two_sum([2,7,11,15], 9) == [0,1]\nassert two_sum([3,2,4], 6) == [1,2]\nassert two_sum([3,3], 6) == [0,1]"
+  },
+  {
+    "qid": "code_easy_03",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "merge_sorted",
+    "prompt": "Write a Python function `merge_sorted(a: list[int], b: list[int]) -> list[int]` that merges two non-decreasing integer lists into a single sorted list.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert merge_sorted([1,3,5], [2,4,6]) == [1,2,3,4,5,6]\nassert merge_sorted([], [1,2]) == [1,2]\nassert merge_sorted([1,1], [1]) == [1,1,1]"
+  },
+  {
+    "qid": "code_easy_04",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "count_vowels",
+    "prompt": "Write a Python function `count_vowels(s: str) -> int` that counts the number of ASCII vowels (a, e, i, o, u, case-insensitive) in `s`.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert count_vowels('Hello World') == 3\nassert count_vowels('AEIOUaeiou') == 10\nassert count_vowels('xyz') == 0"
+  },
+  {
+    "qid": "code_easy_05",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "flatten_once",
+    "prompt": "Write a Python function `flatten_once(nested: list[list[int]]) -> list[int]` that flattens a list of lists by one level.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert flatten_once([[1,2],[],[3,4,5]]) == [1,2,3,4,5]\nassert flatten_once([]) == []"
+  },
+  {
+    "qid": "code_easy_06",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "reverse_words",
+    "prompt": "Write a Python function `reverse_words(s: str) -> str` that reverses the order of whitespace-separated words and joins them with a single space (stripping leading/trailing/extra spaces).\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert reverse_words('  the sky   is blue  ') == 'blue is sky the'\nassert reverse_words('hello') == 'hello'"
+  },
+  {
+    "qid": "code_easy_07",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "is_prime",
+    "prompt": "Write a Python function `is_prime(n: int) -> bool` returning True iff integer `n` is a prime number.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert is_prime(2) is True\nassert is_prime(1) is False\nassert is_prime(0) is False\nassert is_prime(-7) is False\nassert is_prime(97) is True\nassert is_prime(91) is False"
+  },
+  {
+    "qid": "code_easy_08",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "fib_n",
+    "prompt": "Write a Python function `fib_n(n: int) -> int` returning the n-th Fibonacci number where fib_n(0)=0, fib_n(1)=1, fib_n(2)=1.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert fib_n(0) == 0\nassert fib_n(1) == 1\nassert fib_n(10) == 55\nassert fib_n(20) == 6765"
+  },
+  {
+    "qid": "code_easy_09",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "unique_preserve",
+    "prompt": "Write a Python function `unique_preserve(xs: list) -> list` that removes duplicates while preserving first-occurrence order.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert unique_preserve([3,1,2,1,3,4]) == [3,1,2,4]\nassert unique_preserve([]) == []"
+  },
+  {
+    "qid": "code_easy_10",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "valid_parens",
+    "prompt": "Write a Python function `valid_parens(s: str) -> bool` checking whether a string of `()[]{}` brackets is validly balanced.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert valid_parens('()[]{}') is True\nassert valid_parens('([{}])') is True\nassert valid_parens('(]') is False\nassert valid_parens('([)]') is False\nassert valid_parens('') is True"
+  },
+  {
+    "qid": "code_easy_11",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "second_largest",
+    "prompt": "Write a Python function `second_largest(nums: list[int]) -> int | None` returning the second largest distinct integer in `nums`, or None if fewer than 2 distinct values exist.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert second_largest([10, 20, 20, 5]) == 10\nassert second_largest([5, 5]) is None\nassert second_largest([-1, -5, -3]) == -3"
+  },
+  {
+    "qid": "code_easy_12",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "run_length_encode",
+    "prompt": "Write a Python function `run_length_encode(s: str) -> list[tuple[str, int]]` returning consecutive `(char, count)` runs.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert run_length_encode('aaabbc') == [('a',3),('b',2),('c',1)]\nassert run_length_encode('') == []"
+  },
+  {
+    "qid": "code_easy_13",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "anagram_check",
+    "prompt": "Write a Python function `anagram_check(a: str, b: str) -> bool` returning True if `a` and `b` are anagrams ignoring spaces and case.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert anagram_check('Listen', 'Silent') is True\nassert anagram_check('Astronomer', 'Moon starer') is True\nassert anagram_check('abc', 'abd') is False"
+  },
+  {
+    "qid": "code_easy_14",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "matrix_transpose",
+    "prompt": "Write a Python function `matrix_transpose(mat: list[list[int]]) -> list[list[int]]` that returns the transpose of a rectangular matrix (or `[]` if empty).\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert matrix_transpose([[1,2,3],[4,5,6]]) == [[1,4],[2,5],[3,6]]\nassert matrix_transpose([]) == []"
+  },
+  {
+    "qid": "code_easy_15",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "binary_search",
+    "prompt": "Write a Python function `binary_search(nums: list[int], target: int) -> int` returning the index of `target` in sorted list `nums`, or `-1` if absent.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert binary_search([1,3,5,7,9], 7) == 3\nassert binary_search([1,3,5,7,9], 4) == -1\nassert binary_search([], 1) == -1"
+  },
+  {
+    "qid": "code_easy_16",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "rotate_right",
+    "prompt": "Write a Python function `rotate_right(nums: list[int], k: int) -> list[int]` returning a new list rotated right by `k` steps (k >= 0).\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert rotate_right([1,2,3,4,5], 2) == [4,5,1,2,3]\nassert rotate_right([1,2], 5) == [2,1]\nassert rotate_right([], 3) == []"
+  },
+  {
+    "qid": "code_easy_17",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "char_freq_top",
+    "prompt": "Write a Python function `char_freq_top(s: str) -> str` returning the most frequent character in non-empty string `s` (break ties by smallest ASCII character).\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert char_freq_top('abacaba') == 'a'\nassert char_freq_top('bbaa') == 'a'"
+  },
+  {
+    "qid": "code_easy_18",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "sum_digits",
+    "prompt": "Write a Python function `sum_digits(n: int) -> int` returning the sum of decimal digits of `abs(n)`.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert sum_digits(12345) == 15\nassert sum_digits(-908) == 17\nassert sum_digits(0) == 0"
+  },
+  {
+    "qid": "code_easy_19",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "gcd_list",
+    "prompt": "Write a Python function `gcd_list(nums: list[int]) -> int` returning the greatest common divisor of a non-empty list of positive integers.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert gcd_list([12, 18, 24]) == 6\nassert gcd_list([7, 13]) == 1\nassert gcd_list([42]) == 42"
+  },
+  {
+    "qid": "code_easy_20",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "chunk_list",
+    "prompt": "Write a Python function `chunk_list(xs: list, size: int) -> list[list]` splitting `xs` into consecutive chunks of length `size` (last chunk may be shorter).\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert chunk_list([1,2,3,4,5], 2) == [[1,2],[3,4],[5]]\nassert chunk_list([], 3) == []"
+  },
+  {
+    "qid": "code_easy_21",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "roman_to_int",
+    "prompt": "Write a Python function `roman_to_int(s: str) -> int` converting a valid Roman numeral (1 to 3999) into an integer.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert roman_to_int('III') == 3\nassert roman_to_int('LVIII') == 58\nassert roman_to_int('MCMXCIV') == 1994"
+  },
+  {
+    "qid": "code_easy_22",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "int_to_binary",
+    "prompt": "Write a Python function `int_to_binary(n: int) -> str` converting non-negative integer `n` to its binary string without `'0b'` prefix.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert int_to_binary(0) == '0'\nassert int_to_binary(13) == '1101'\nassert int_to_binary(255) == '11111111'"
+  },
+  {
+    "qid": "code_easy_23",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "max_subarray",
+    "prompt": "Write a Python function `max_subarray(nums: list[int]) -> int` returning the maximum sum of any contiguous non-empty subarray.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert max_subarray([-2,1,-3,4,-1,2,1,-5,4]) == 6\nassert max_subarray([-5,-2,-8]) == -2\nassert max_subarray([1]) == 1"
+  },
+  {
+    "qid": "code_easy_24",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "pascal_row",
+    "prompt": "Write a Python function `pascal_row(k: int) -> list[int]` returning the 0-indexed k-th row of Pascal's triangle.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert pascal_row(0) == [1]\nassert pascal_row(4) == [1,4,6,4,1]\nassert pascal_row(5) == [1,5,10,10,5,1]"
+  },
+  {
+    "qid": "code_easy_25",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "is_sorted_rotated",
+    "prompt": "Write a Python function `is_sorted_rotated(nums: list[int]) -> bool` returning True if `nums` is a non-decreasing array rotated some number of times (possibly 0).\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert is_sorted_rotated([3,4,5,1,2]) is True\nassert is_sorted_rotated([2,1,3,4]) is False\nassert is_sorted_rotated([1,2,3]) is True"
+  },
+  {
+    "qid": "code_easy_26",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "word_count",
+    "prompt": "Write a Python function `word_count(text: str) -> dict[str, int]` returning lowercase word frequencies (split on whitespace, strip `.,!?` from ends).\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert word_count('Hello, world! Hello.') == {'hello': 2, 'world': 1}\nassert word_count('') == {}"
+  },
+  {
+    "qid": "code_easy_27",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "prefix_sums",
+    "prompt": "Write a Python function `prefix_sums(nums: list[int]) -> list[int]` returning running cumulative sums.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert prefix_sums([1,2,3,4]) == [1,3,6,10]\nassert prefix_sums([]) == []"
+  },
+  {
+    "qid": "code_easy_28",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "intersection_sorted",
+    "prompt": "Write a Python function `intersection_sorted(a: list[int], b: list[int]) -> list[int]` returning the sorted list of distinct elements present in both `a` and `b`.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert intersection_sorted([1,2,2,3], [2,2,3,4]) == [2,3]\nassert intersection_sorted([1,3], [2,4]) == []"
+  },
+  {
+    "qid": "code_easy_29",
+    "domain": "code_easy",
+    "tier": "easy",
+    "grade_type": "python_test",
+    "func_name": "caesar_shift",
+    "prompt": "Write a Python function `caesar_shift(s: str, k: int) -> str` shifting ASCII letters by `k` positions preserving case and leaving non-letters unchanged.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert caesar_shift('Abc-Z!', 2) == 'Cde-B!'\nassert caesar_shift('xyz', 3) == 'abc'"
+  },
+  {
+    "qid": "math_hard_00",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "Find the remainder when $7^{2025} + 11^{2025}$ is divided by 1000.\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "58"
+  },
+  {
+    "qid": "math_hard_01",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "How many ordered 4-tuples of integers $(x_1, x_2, x_3, x_4)$ satisfy $x_1 + x_2 + x_3 + x_4 = 30$ with $0 \\le x_i \\le 10$ for every $i$?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "286"
+  },
+  {
+    "qid": "math_hard_02",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "Find the sum of all positive integers $n \\le 500$ such that $n^2 + 3n + 1$ is divisible by 19.\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "13263"
+  },
+  {
+    "qid": "math_hard_03",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "How many 8-bit binary strings contain neither three consecutive 1s (`111`) nor two consecutive 0s (`00`)?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "16"
+  },
+  {
+    "qid": "math_hard_04",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "How many trailing zeros does $2025!$ have when written in base 12?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "1008"
+  },
+  {
+    "qid": "math_hard_05",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "Find the smallest positive integer $x$ satisfying $x \\equiv 3 \\pmod{7}$, $x \\equiv 5 \\pmod{11}$, and $x \\equiv 9 \\pmod{13}$.\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "269"
+  },
+  {
+    "qid": "math_hard_06",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "How many permutations $(p_1, p_2, \\dots, p_7)$ of $\\{1, 2, \\dots, 7\\}$ have no fixed points ($p_i \\ne i$ for all $i$) and satisfy $p_1 \\in \\{2, 3\\}$?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "618"
+  },
+  {
+    "qid": "math_hard_07",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "Find the sum of all positive divisors of $N = 2^4 \\cdot 3^3 \\cdot 5^2$ that are NOT divisible by 6.\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "2170"
+  },
+  {
+    "qid": "math_hard_08",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "How many shortest lattice paths (moving only right or up by 1 unit) go from $(0,0)$ to $(6,6)$ without passing through $(3,3)$ or $(4,2)$?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "299"
+  },
+  {
+    "qid": "math_hard_09",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "How many pairs of integers $(a, b)$ with $1 \\le a < b \\le 60$ satisfy both $7 \\mid (a + b)$ and $2 \\mid (ab)$?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "191"
+  },
+  {
+    "qid": "math_hard_10",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "A sequence is defined by $a_0 = 1$, $a_1 = 2$, and $a_n = 3a_{n-1} - 2a_{n-2} + n$ for $n \\ge 2$. Find the remainder when $a_{20}$ is divided by 1000.\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "51"
+  },
+  {
+    "qid": "math_hard_11",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "How many positive integers $n \\le 1000$ are relatively prime to 210?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "228"
+  },
+  {
+    "qid": "math_hard_12",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "What is the sum of the base-10 digits of $2^{20} \\cdot 5^{15}$?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "5"
+  },
+  {
+    "qid": "math_hard_13",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "How many non-degenerate triangles with integer side lengths $a \\le b \\le c \\le 20$ have a perimeter divisible by 3?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "281"
+  },
+  {
+    "qid": "math_hard_14",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "Find the greatest integer less than or equal to $(3 + \\sqrt{5})^8$.\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "564991"
+  },
+  {
+    "qid": "math_hard_15",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "In how many ways can a $2 \\times 12$ grid be completely tiled using $1 \\times 2$ dominoes (in either orientation) and $2 \\times 2$ squares?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "2731"
+  },
+  {
+    "qid": "math_hard_16",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "Find the smallest positive integer $k$ such that $2^k \\equiv 1 \\pmod{101}$.\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "100"
+  },
+  {
+    "qid": "math_hard_17",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "How many subsets (including the empty set) of $\\{1, 2, \\dots, 12\\}$ have a sum of elements divisible by 3?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "1376"
+  },
+  {
+    "qid": "math_hard_18",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "Compute $\\sum_{k=1}^{40} \\lfloor k^2 / 7 \\rfloor$.\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "3151"
+  },
+  {
+    "qid": "math_hard_19",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "How many 4-digit positive integers have strictly increasing digits from left to right and are divisible by 9?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "14"
+  },
+  {
+    "qid": "math_hard_20",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "For each $k \\in \\{1, 2, \\dots, 16\\}$, let $r_k \\in \\{1, 2, \\dots, 16\\}$ be the unique integer such that $k \\cdot r_k \\equiv 1 \\pmod{17}$. Compute $\\sum_{k=1}^{16} r_k \\cdot (k \\bmod 5)$.\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "261"
+  },
+  {
+    "qid": "math_hard_21",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "How many pairs of integers $(a, b)$ with $a \\ge b \\ge 0$ satisfy $a^2 + b^2 = 325$?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "3"
+  },
+  {
+    "qid": "math_hard_22",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "A fair coin is flipped repeatedly until the consecutive pattern `HHTH` appears. What is the expected total number of flips?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "18"
+  },
+  {
+    "qid": "math_hard_23",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "In how many ways can the 5 vertices of a labeled cycle graph $C_5$ be colored using 4 available colors so that no two adjacent vertices share the same color?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "240"
+  },
+  {
+    "qid": "math_hard_24",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "Find the largest prime factor of $2^{18} - 1$.\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "73"
+  },
+  {
+    "qid": "math_hard_25",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "Find the coefficient of $x^{10}$ in the expansion of $(1 + x + x^2)^8$.\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "784"
+  },
+  {
+    "qid": "math_hard_26",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "How many ordered triples of positive integers $(a, b, c)$ satisfy $\\operatorname{lcm}(a, b, c) = 60$?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "931"
+  },
+  {
+    "qid": "math_hard_27",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "Find the remainder when $3^{27}$ is divided by 1000.\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "987"
+  },
+  {
+    "qid": "math_hard_28",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "How many distinct arrangements of the letters in `AABBCCDD` have no two identical letters adjacent?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "864"
+  },
+  {
+    "qid": "math_hard_29",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "How many ordered pairs of integers $(x, y)$ with $1 \\le x, y \\le 100$ satisfy $5 \\mid (x^2 + y^2)$?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "3600"
+  },
+  {
+    "qid": "math_hard_30",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "Find the smallest positive integer $n$ such that Euler's totient function satisfies $\\varphi(n) = 72$.\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "73"
+  },
+  {
+    "qid": "math_hard_31",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "In how many ways can we choose 4 vertices of a regular 12-gon such that no two chosen vertices are adjacent along the perimeter?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "105"
+  },
+  {
+    "qid": "math_hard_32",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "Find the sum of all positive integers $n$ for which $\\frac{n^2 + 20}{n + 2}$ is an integer.\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "45"
+  },
+  {
+    "qid": "math_hard_33",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "Let $F_1 = 1, F_2 = 1, F_n = F_{n-1} + F_{n-2}$ be the Fibonacci sequence. Compute $\\sum_{k=1}^{15} \\gcd(F_k, F_{k+3})$.\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "20"
+  },
+  {
+    "qid": "math_hard_34",
+    "domain": "math_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "How many $4 \\times 4$ matrices with entries in $\\{0, 1\\}$ have every row sum equal to 2 and every column sum equal to 2?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "90"
+  },
+  {
+    "qid": "code_hard_00",
+    "domain": "code_hard",
+    "tier": "hard",
+    "grade_type": "python_test",
+    "func_name": "edit_distance_weighted",
+    "prompt": "Write a Python function `edit_distance_weighted(a: str, b: str, ins: int, dele: int, sub: int) -> int` returning the minimum cost to transform string `a` into string `b` where inserting a character costs `ins`, deleting costs `dele`, and substituting a different character costs `sub` (matching costs 0).\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert edit_distance_weighted('kitten', 'sitting', 2, 3, 4) == 10\nassert edit_distance_weighted('abc', 'yabd', 1, 2, 3) == 4\nassert edit_distance_weighted('', 'abc', 2, 5, 1) == 6\nassert edit_distance_weighted('same', 'same', 1, 1, 1) == 0"
+  },
+  {
+    "qid": "code_hard_01",
+    "domain": "code_hard",
+    "tier": "hard",
+    "grade_type": "python_test",
+    "func_name": "weighted_interval_scheduling",
+    "prompt": "Write a Python function `weighted_interval_scheduling(intervals: list[tuple[int, int, int]]) -> int` where each tuple is `(start, end, weight)` with `start < end`. Intervals `[s1, e1)` and `[s2, e2)` are compatible if `e1 <= s2` or `e2 <= s1`. Return the maximum total weight of pairwise compatible intervals.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert weighted_interval_scheduling([(1,3,5),(2,5,6),(4,6,5),(6,7,4),(5,8,11),(7,9,2)]) == 17\nassert weighted_interval_scheduling([(0,10,100),(1,2,30),(2,3,30),(3,4,50)]) == 110\nassert weighted_interval_scheduling([]) == 0"
+  },
+  {
+    "qid": "code_hard_02",
+    "domain": "code_hard",
+    "tier": "hard",
+    "grade_type": "python_test",
+    "func_name": "tsp_bitmask",
+    "prompt": "Write a Python function `tsp_bitmask(dist: list[list[int]]) -> int` that given an `n x n` (`1 <= n <= 12`) distance matrix finds the minimum length of a Hamiltonian cycle starting and ending at node 0 and visiting every node exactly once.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert tsp_bitmask([[0,10,15,20],[10,0,35,25],[15,35,0,30],[20,25,30,0]]) == 80\nassert tsp_bitmask([[0,2,9,10],[1,0,6,4],[15,7,0,8],[6,3,12,0]]) == 21\nassert tsp_bitmask([[0]]) == 0"
+  },
+  {
+    "qid": "code_hard_03",
+    "domain": "code_hard",
+    "tier": "hard",
+    "grade_type": "python_test",
+    "func_name": "count_inversions",
+    "prompt": "Write a Python function `count_inversions(nums: list[int]) -> int` returning the number of pairs `(i, j)` with `i < j` and `nums[i] > nums[j]` in O(n log n) time.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert count_inversions([2,4,1,3,5]) == 3\nassert count_inversions([5,4,3,2,1]) == 10\nassert count_inversions([1,2,3]) == 0\nassert count_inversions([3,1,2,1]) == 4"
+  },
+  {
+    "qid": "code_hard_04",
+    "domain": "code_hard",
+    "tier": "hard",
+    "grade_type": "python_test",
+    "func_name": "regex_match",
+    "prompt": "Write a Python function `regex_match(s: str, p: str) -> bool` supporting `.` (any single char) and `*` (zero or more of the preceding element), matching the entire string `s`.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert regex_match('aa', 'a') is False\nassert regex_match('aa', 'a*') is True\nassert regex_match('ab', '.*') is True\nassert regex_match('aab', 'c*a*b') is True\nassert regex_match('mississippi', 'mis*is*p*.') is False"
+  },
+  {
+    "qid": "code_hard_05",
+    "domain": "code_hard",
+    "tier": "hard",
+    "grade_type": "python_test",
+    "func_name": "shortest_path_k_skips",
+    "prompt": "Write a Python function `shortest_path_k_skips(n: int, edges: list[tuple[int, int, int]], k: int) -> int` on a directed graph with vertices `0..n-1` and weighted edges `(u, v, w)` (`w >= 0`). You may traverse up to `k` edges at cost 0. Return the minimum cost from `0` to `n-1`, or `-1` if unreachable.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert shortest_path_k_skips(4, [(0,1,10),(1,2,10),(2,3,10),(0,3,25)], 1) == 0\nassert shortest_path_k_skips(4, [(0,1,5),(1,2,100),(2,3,5)], 1) == 10\nassert shortest_path_k_skips(3, [(0,1,4)], 1) == -1"
+  },
+  {
+    "qid": "code_hard_06",
+    "domain": "code_hard",
+    "tier": "hard",
+    "grade_type": "python_test",
+    "func_name": "longest_increasing_subseq_count",
+    "prompt": "Write a Python function `lis_count(nums: list[int]) -> int` returning the number of distinct-index strictly increasing subsequences of maximum length.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert lis_count([1,3,5,4,7]) == 2\nassert lis_count([2,2,2,2,2]) == 5\nassert lis_count([1,2,4,3,5,4,7,2]) == 3"
+  },
+  {
+    "qid": "code_hard_07",
+    "domain": "code_hard",
+    "tier": "hard",
+    "grade_type": "python_test",
+    "func_name": "min_window_subseq",
+    "prompt": "Write a Python function `min_window_subseq(s: str, t: str) -> str` returning the shortest contiguous substring of `s` that contains `t` as a subsequence (break ties by earliest start; return `''` if none exists).\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert min_window_subseq('abcdebdde', 'bde') == 'bcde'\nassert min_window_subseq('jmeqksfrsdcmsiwvaovztaqenprpvnbstl', 'u') == ''\nassert min_window_subseq('cnhczmccqouqadqtmjjzl', 'mm') == 'mccqouqadqtm'"
+  },
+  {
+    "qid": "code_hard_08",
+    "domain": "code_hard",
+    "tier": "hard",
+    "grade_type": "python_test",
+    "func_name": "burst_balloons",
+    "prompt": "Write a Python function `burst_balloons(nums: list[int]) -> int` solving the classic Burst Balloons DP problem: bursting balloon `i` yields `nums[left]*nums[i]*nums[right]` coins (boundary values = 1). Return the maximum coins.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert burst_balloons([3,1,5,8]) == 167\nassert burst_balloons([1,5]) == 10\nassert burst_balloons([7]) == 7"
+  },
+  {
+    "qid": "code_hard_09",
+    "domain": "code_hard",
+    "tier": "hard",
+    "grade_type": "python_test",
+    "func_name": "median_two_sorted",
+    "prompt": "Write a Python function `median_two_sorted(a: list[int], b: list[int]) -> float` returning the exact median of two sorted lists in O(log(m+n)) time.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert median_two_sorted([1,3], [2]) == 2.0\nassert median_two_sorted([1,2], [3,4]) == 2.5\nassert median_two_sorted([], [5]) == 5.0\nassert median_two_sorted([1,2,3], [4,5,6,7]) == 4.0"
+  },
+  {
+    "qid": "code_hard_10",
+    "domain": "code_hard",
+    "tier": "hard",
+    "grade_type": "python_test",
+    "func_name": "eval_rpn_infix",
+    "prompt": "Write a Python function `eval_infix(expr: str) -> int` evaluating an arithmetic expression containing non-negative integers, `+`, `-`, `*`, `/` (integer division truncating toward zero), parentheses `(...)`, and spaces.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert eval_infix('3 + 2 * 2') == 7\nassert eval_infix('(1 + (4 + 5 + 2) - 3) + (6 + 8)') == 23\nassert eval_infix('14 - 3 * (2 + 4) / 2') == 5\nassert eval_infix('(10 - 25) / 4') == -3"
+  },
+  {
+    "qid": "code_hard_11",
+    "domain": "code_hard",
+    "tier": "hard",
+    "grade_type": "python_test",
+    "func_name": "max_rect_histogram",
+    "prompt": "Write a Python function `max_rect_histogram(heights: list[int]) -> int` returning the largest rectangular area in a histogram with bar width 1.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert max_rect_histogram([2,1,5,6,2,3]) == 10\nassert max_rect_histogram([2,4]) == 4\nassert max_rect_histogram([6,2,5,4,5,1,6]) == 12"
+  },
+  {
+    "qid": "code_hard_12",
+    "domain": "code_hard",
+    "tier": "hard",
+    "grade_type": "python_test",
+    "func_name": "word_ladder_len",
+    "prompt": "Write a Python function `word_ladder_len(begin: str, end: str, word_list: list[str]) -> int` returning the number of words in the shortest transformation sequence from `begin` to `end` changing one letter at a time with all intermediate words in `word_list` (0 if impossible).\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert word_ladder_len('hit', 'cog', ['hot','dot','dog','lot','log','cog']) == 5\nassert word_ladder_len('hit', 'cog', ['hot','dot','dog','lot','log']) == 0"
+  },
+  {
+    "qid": "code_hard_13",
+    "domain": "code_hard",
+    "tier": "hard",
+    "grade_type": "python_test",
+    "func_name": "alien_order_valid",
+    "prompt": "Write a Python function `can_finish_courses(n: int, prereqs: list[tuple[int, int]]) -> bool` returning True iff all `n` courses `0..n-1` can be completed given directed prerequisite pairs `(course, prereq)` (i.e. no cycle).\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert can_finish_courses(4, [(1,0),(2,1),(3,2)]) is True\nassert can_finish_courses(4, [(1,0),(2,1),(0,2)]) is False\nassert can_finish_courses(3, [(0,1),(1,2),(2,1)]) is False"
+  },
+  {
+    "qid": "code_hard_14",
+    "domain": "code_hard",
+    "tier": "hard",
+    "grade_type": "python_test",
+    "func_name": "partition_k_equal",
+    "prompt": "Write a Python function `can_partition_k(nums: list[int], k: int) -> bool` returning True iff `nums` can be partitioned into `k` non-empty subsets with equal sum.\nWrite a clean, self-contained Python 3 implementation inside a ```python ... ``` code block.",
+    "tests": "assert can_partition_k([4,3,2,3,5,2,1], 4) is True\nassert can_partition_k([1,2,3,4], 3) is False\nassert can_partition_k([2,2,2,2,3,4,5], 4) is False"
+  },
+  {
+    "qid": "logic_hard_00",
+    "domain": "logic_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "In a standard game of Nim with three piles of sizes 13, 19, and 27, the first player wants to make a single winning move (leaving a Nim-sum of 0). How many stones must the first player remove?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "5"
+  },
+  {
+    "qid": "logic_hard_01",
+    "domain": "logic_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "Two players alternate removing 1, 3, or 4 stones from a single pile; the player who takes the last stone wins. Among starting pile sizes $n \\in \\{1, 2, \\dots, 100\\}$, how many are losing positions for the first player?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "29"
+  },
+  {
+    "qid": "logic_hard_02",
+    "domain": "logic_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "On an $8 \\times 8$ chessboard with coordinates $(0,0)$ to $(7,7)$, what is the minimum number of knight moves to travel from $(0,0)$ to $(7,7)$ without landing on $(3,3)$ or $(4,4)$?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "6"
+  },
+  {
+    "qid": "logic_hard_03",
+    "domain": "logic_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "Six people A, B, C, D, E, F sit in a row of 6 seats numbered 1 to 6 from left to right. (1) A is not in seat 1 or 6. (2) B sits immediately to the left of C. (3) D sits somewhere to the left of E. (4) F sits adjacent to A. (5) E is not in seat 6. (6) C is not adjacent to D. How many valid seating arrangements exist?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "7"
+  },
+  {
+    "qid": "logic_hard_04",
+    "domain": "logic_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "Using six distinct digits $A, B, C, D, E, F \\in \\{0, 1, \\dots, 9\\}$ with $A, C, E \\ne 0$ and $A < C$, how many solutions satisfy the two-digit addition $\\overline{AB} + \\overline{CD} = 97$ (where $E=9, F=7$)?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "8"
+  },
+  {
+    "qid": "logic_hard_05",
+    "domain": "logic_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "There are 120 closed lockers numbered 1 to 120. For each integer $d$ from 1 to 120 that is NOT a prime number, we toggle every locker whose number is a multiple of $d$. After all such toggles, how many lockers are open?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "49"
+  },
+  {
+    "qid": "logic_hard_06",
+    "domain": "logic_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "41 people stand in a circle numbered 1 to 41. Starting from person 1, every 3rd remaining person is eliminated (first 3, then 6, 9, ...) until only one person remains. What is the number of the last remaining person?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "31"
+  },
+  {
+    "qid": "logic_hard_07",
+    "domain": "logic_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "You have an unlimited water supply and two unmarked jugs of capacities 5 liters and 7 liters. Each move consists of filling a jug completely, emptying a jug completely, or pouring from one jug into the other until the first is empty or the second is full. What is the minimum number of moves required to have exactly 4 liters in one of the jugs?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "6"
+  },
+  {
+    "qid": "logic_hard_08",
+    "domain": "logic_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "On an island of Knights (who always tell the truth) and Knaves (who always lie), five residents A, B, C, D, E make these statements: A says 'Exactly two of us are knights.' B says 'A and C are of different types.' C says 'If B is a knight, then D is a knave.' D says 'At least three of us are knights.' E says 'C and D are both knaves.' How many of the five residents are knights?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "2"
+  },
+  {
+    "qid": "logic_hard_09",
+    "domain": "logic_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "In how many distinct ways can you make 50 cents using unlimited coins of denominations 1, 5, 10, and 25 cents (order of coins does not matter)?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "49"
+  },
+  {
+    "qid": "logic_hard_10",
+    "domain": "logic_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "How many times during a 12-hour period (from 12:00 noon inclusive to 12:00 midnight exclusive) do the hour hand and minute hand of a standard analog clock form a right angle (90 degrees)?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "22"
+  },
+  {
+    "qid": "logic_hard_11",
+    "domain": "logic_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "How many independent sets (subsets of vertices containing no two adjacent vertices, including the empty set) does a path graph $P_8$ on 8 vertices have?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "55"
+  },
+  {
+    "qid": "logic_hard_12",
+    "domain": "logic_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "In a variant of the Tower of Hanoi with 5 disks on peg A, you must move the entire stack to peg C, but direct moves between peg A and peg C are forbidden (every move must be to or from peg B), and a larger disk can never rest on a smaller disk. What is the minimum number of moves?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "242"
+  },
+  {
+    "qid": "logic_hard_13",
+    "domain": "logic_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "Five people need to cross a narrow bridge at night with one flashlight. At most two people can cross at a time, and any crossing group must carry the flashlight and move at the slower person's pace. Their individual crossing times are 1, 2, 5, 8, and 13 minutes. What is the minimum total time in minutes for all five people to cross?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "26"
+  },
+  {
+    "qid": "logic_hard_14",
+    "domain": "logic_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "In how many ways can 5 identical non-attacking rooks be placed on a $5 \\times 5$ chessboard such that no rook lies on the main diagonal (squares $(i, i)$ for $1 \\le i \\le 5$)?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "44"
+  },
+  {
+    "qid": "logic_hard_15",
+    "domain": "logic_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "Starting from the number 1, in each move you may either add 1 or multiply by 2. What is the minimum number of moves required to reach exactly 2025?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "17"
+  },
+  {
+    "qid": "logic_hard_16",
+    "domain": "logic_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "How many labeled spanning trees does the graph obtained by removing a single edge from the complete graph $K_5$ have?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "75"
+  },
+  {
+    "qid": "logic_hard_17",
+    "domain": "logic_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "How many binary strings of length 10 have five 0s and five 1s such that every prefix has at least as many 0s as 1s?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "42"
+  },
+  {
+    "qid": "logic_hard_18",
+    "domain": "logic_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "Two players play a game with two piles of 7 and 10 stones. On each turn a player removes 1, 2, or 3 stones from a single pile; the player who takes the last stone wins. To force a win from $(7, 10)$, how many stones should the first player remove from the pile of 7?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "1"
+  },
+  {
+    "qid": "logic_hard_19",
+    "domain": "logic_hard",
+    "tier": "hard",
+    "grade_type": "exact_num",
+    "prompt": "Starting at height 0, a particle takes 6 steps where each step changes its height by $-1$, $0$, or $+1$. How many such 6-step paths end at height 0 and never go below height 0?\nPut your final answer as a single number or short string inside \\boxed{}.",
+    "answer": "51"
+  },
+  {
+    "qid": "aime2025_00",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 0,
+    "prompt": "[AIME 2025 I Problem #1 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "70",
+    "source_ref": "AIME 2025 I #1"
+  },
+  {
+    "qid": "aime2025_01",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 1,
+    "prompt": "[AIME 2025 I Problem #2 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "16",
+    "source_ref": "AIME 2025 I #2"
+  },
+  {
+    "qid": "aime2025_02",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 2,
+    "prompt": "[AIME 2025 I Problem #3 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "504",
+    "source_ref": "AIME 2025 I #3"
+  },
+  {
+    "qid": "aime2025_03",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 3,
+    "prompt": "[AIME 2025 I Problem #4 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "77",
+    "source_ref": "AIME 2025 I #4"
+  },
+  {
+    "qid": "aime2025_04",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 4,
+    "prompt": "[AIME 2025 I Problem #5 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "117",
+    "source_ref": "AIME 2025 I #5"
+  },
+  {
+    "qid": "aime2025_05",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 5,
+    "prompt": "[AIME 2025 I Problem #6 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "279",
+    "source_ref": "AIME 2025 I #6"
+  },
+  {
+    "qid": "aime2025_06",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 6,
+    "prompt": "[AIME 2025 I Problem #7 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "62",
+    "source_ref": "AIME 2025 I #7"
+  },
+  {
+    "qid": "aime2025_07",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 7,
+    "prompt": "[AIME 2025 I Problem #8 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "588",
+    "source_ref": "AIME 2025 I #8"
+  },
+  {
+    "qid": "aime2025_08",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 8,
+    "prompt": "[AIME 2025 I Problem #9 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "821",
+    "source_ref": "AIME 2025 I #9"
+  },
+  {
+    "qid": "aime2025_09",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 9,
+    "prompt": "[AIME 2025 I Problem #10 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "468",
+    "source_ref": "AIME 2025 I #10"
+  },
+  {
+    "qid": "aime2025_10",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 10,
+    "prompt": "[AIME 2025 I Problem #11 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "49",
+    "source_ref": "AIME 2025 I #11"
+  },
+  {
+    "qid": "aime2025_11",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 11,
+    "prompt": "[AIME 2025 I Problem #12 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "259",
+    "source_ref": "AIME 2025 I #12"
+  },
+  {
+    "qid": "aime2025_12",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 12,
+    "prompt": "[AIME 2025 I Problem #13 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "81",
+    "source_ref": "AIME 2025 I #13"
+  },
+  {
+    "qid": "aime2025_13",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 13,
+    "prompt": "[AIME 2025 I Problem #14 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "510",
+    "source_ref": "AIME 2025 I #14"
+  },
+  {
+    "qid": "aime2025_14",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 14,
+    "prompt": "[AIME 2025 I Problem #15 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "106",
+    "source_ref": "AIME 2025 I #15"
+  },
+  {
+    "qid": "aime2025_15",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 15,
+    "prompt": "[AIME 2025 II Problem #1 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "237",
+    "source_ref": "AIME 2025 II #1"
+  },
+  {
+    "qid": "aime2025_16",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 16,
+    "prompt": "[AIME 2025 II Problem #2 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "293",
+    "source_ref": "AIME 2025 II #2"
+  },
+  {
+    "qid": "aime2025_17",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 17,
+    "prompt": "[AIME 2025 II Problem #3 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "204",
+    "source_ref": "AIME 2025 II #3"
+  },
+  {
+    "qid": "aime2025_18",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 18,
+    "prompt": "[AIME 2025 II Problem #4 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "82",
+    "source_ref": "AIME 2025 II #4"
+  },
+  {
+    "qid": "aime2025_19",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 19,
+    "prompt": "[AIME 2025 II Problem #5 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "149",
+    "source_ref": "AIME 2025 II #5"
+  },
+  {
+    "qid": "aime2025_20",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 20,
+    "prompt": "[AIME 2025 II Problem #6 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "610",
+    "source_ref": "AIME 2025 II #6"
+  },
+  {
+    "qid": "aime2025_21",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 21,
+    "prompt": "[AIME 2025 II Problem #7 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "907",
+    "source_ref": "AIME 2025 II #7"
+  },
+  {
+    "qid": "aime2025_22",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 22,
+    "prompt": "[AIME 2025 II Problem #8 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "336",
+    "source_ref": "AIME 2025 II #8"
+  },
+  {
+    "qid": "aime2025_23",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 23,
+    "prompt": "[AIME 2025 II Problem #9 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "113",
+    "source_ref": "AIME 2025 II #9"
+  },
+  {
+    "qid": "aime2025_24",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 24,
+    "prompt": "[AIME 2025 II Problem #10 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "19",
+    "source_ref": "AIME 2025 II #10"
+  },
+  {
+    "qid": "aime2025_25",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 25,
+    "prompt": "[AIME 2025 II Problem #11 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "104",
+    "source_ref": "AIME 2025 II #11"
+  },
+  {
+    "qid": "aime2025_26",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 26,
+    "prompt": "[AIME 2025 II Problem #12 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "735",
+    "source_ref": "AIME 2025 II #12"
+  },
+  {
+    "qid": "aime2025_27",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 27,
+    "prompt": "[AIME 2025 II Problem #13 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "248",
+    "source_ref": "AIME 2025 II #13"
+  },
+  {
+    "qid": "aime2025_28",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 28,
+    "prompt": "[AIME 2025 II Problem #14 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "60",
+    "source_ref": "AIME 2025 II #14"
+  },
+  {
+    "qid": "aime2025_29",
+    "domain": "aime2025",
+    "tier": "hard",
+    "grade_type": "reused_aime",
+    "aime_id": 29,
+    "prompt": "[AIME 2025 II Problem #15 — full problem text omitted due to MAA copyright; obtain from official AIME 2025 source]",
+    "answer": "240",
+    "source_ref": "AIME 2025 II #15"
+  }
+]

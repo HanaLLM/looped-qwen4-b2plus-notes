@@ -1,0 +1,90 @@
+diff --git a/engine/src/kernels/cuda/loop_adapter.cu b/engine/src/kernels/cuda/loop_adapter.cu
+index cedb125..69f3736 100644
+--- a/engine/src/kernels/cuda/loop_adapter.cu
++++ b/engine/src/kernels/cuda/loop_adapter.cu
+@@ -1934,7 +1934,7 @@ namespace {
+ 
+ struct AdaptInterveneState {
+     bool initialized = false;
+-    int mode = 0;         // 0=off, 1=A1, 2=A2, 3=B1, 4=B2, 5=C1, 6=D1, 7=E_stream, 8=E_stream_h1, 9=E_lowrank
++    int mode = 0;         // 0=off, 1=A1, 2=A2, 3=B1, 4=B2, 5=C1, 6=D1, 7=E_stream, 8=E_stream_h1, 9=E_lowrank, 10=E_stream_t2
+     int phase_mask = 3;   // bit0=prefill, bit1=decode (default both=3)
+     float c_stream[4] = {0.0f, 0.0f, 0.0f, 0.0f};
+     int lr_base_mode = 2; // 1=h1, 2=h2
+@@ -1967,7 +1967,21 @@ void init_adapt_intervene() {
+     else if (std::strcmp(spec, "B2") == 0) g_iv.mode = 4;
+     else if (std::strcmp(spec, "C1") == 0) g_iv.mode = 5;
+     else if (std::strcmp(spec, "D1") == 0) g_iv.mode = 6;
+-    else if (std::strncmp(spec, "E_stream:", 9) == 0) {
++    else if (std::strncmp(spec, "E_stream_t2:", 12) == 0) {
++        float c0 = 0.0f, c1 = 0.0f, c2 = 0.0f, c3 = 0.0f;
++        char extra = '\0';
++        const int parsed = std::sscanf(spec + 12, "%f,%f,%f,%f %c", &c0, &c1, &c2, &c3, &extra);
++        if (parsed == 4 && std::isfinite(c0) && std::isfinite(c1) && std::isfinite(c2) && std::isfinite(c3)) {
++            g_iv.mode = 10;
++            g_iv.c_stream[0] = c0;
++            g_iv.c_stream[1] = c1;
++            g_iv.c_stream[2] = c2;
++            g_iv.c_stream[3] = c3;
++        } else {
++            std::fprintf(stderr, "strata adapt: invalid E_stream_t2 spec (expected 4 finite floats): %s\n", spec);
++            g_iv.mode = 0;
++        }
++    } else if (std::strncmp(spec, "E_stream:", 9) == 0) {
+         g_iv.mode = 7;
+         std::sscanf(spec + 9, "%f,%f,%f,%f", &g_iv.c_stream[0], &g_iv.c_stream[1], &g_iv.c_stream[2], &g_iv.c_stream[3]);
+     } else if (std::strncmp(spec, "E_stream_h1:", 12) == 0) {
+@@ -2046,6 +2060,24 @@ __global__ void adapt_intervene_elem_kernel(const float* __restrict__ h0, const
+     R_out[idx] = val;
+ }
+ 
++// Dedicated in-place pullback kernel for E_stream_t2 (mode 10: --loop-passes 2, hc == 4).
++// Uses a single mutable pointer for h2/R_out to avoid __restrict__ aliasing UB.
++// Grid-stride loop over tokens supports n_tok > 65535 safely.
++__global__ void adapt_intervene_t2_inplace_kernel(const float* __restrict__ h1,
++                                                  float* __restrict__ h2_inout,
++                                                  float c0, float c1, float c2, float c3,
++                                                  int n_embd, int hc_dim, int n_tok) {
++    const int j = blockIdx.x * blockDim.x + threadIdx.x;
++    if (j >= hc_dim) return;
++    const int s = j / n_embd;
++    const float cs = (s == 0) ? c0 : ((s == 1) ? c1 : ((s == 2) ? c2 : c3));
++    for (int t = blockIdx.y; t < n_tok; t += gridDim.y) {
++        const size_t idx = (size_t) t * (size_t) hc_dim + (size_t) j;
++        const float v2 = h2_inout[idx];
++        h2_inout[idx] = v2 + cs * (v2 - h1[idx]);
++    }
++}
++
+ // Global per-token norm/dot extrapolation kernel (mode 5: C1 damped, mode 6: D1 projected)
+ // Launch: grid(n_tok), block(256)
+ __global__ void adapt_intervene_vec_kernel(const float* __restrict__ h0, const float* __restrict__ h1,
+@@ -2177,9 +2209,26 @@ void loop_adapt_intervene(const float* h0, const float* h1, const float* h2, con
+     const int hc_dim = (int) la.hc_dim;
+     const int n_embd = (int) la.n_embd;
+     const int hc = (int) la.hc;
+-    (void) h3;
+ 
+-    if (g_iv.mode == 1 || g_iv.mode == 2 || g_iv.mode == 3 || g_iv.mode == 4 || g_iv.mode == 7 || g_iv.mode == 8) {
++    if (g_iv.mode == 10) {
++        // Under --loop-passes 2, callers pass the final pass state as both h3 and R_out (h3 == R_out);
++        // the h2 argument is unused. Apply E_stream_t2 only when passes == 2, streams == 4, and h1 != R_out.
++        if (la.num_passes != 2 || hc != 4 || hc_dim != 4 * n_embd ||
++            h1 == nullptr || R_out == nullptr || h3 != R_out || h1 == R_out) {
++            static bool warned_t2_guard = false;
++            if (!warned_t2_guard) {
++                warned_t2_guard = true;
++                std::fprintf(stderr,
++                             "strata adapt: E_stream_t2 skipped by guard (num_passes=%d, hc=%d, hc_dim=%d, n_embd=%d, alias=%d)\n",
++                             la.num_passes, hc, hc_dim, n_embd, (int) (h3 != R_out || h1 == R_out));
++            }
++            return;
++        }
++        const unsigned grid_y = (unsigned) std::min(n_tok, 65535);
++        adapt_intervene_t2_inplace_kernel<<<dim3((unsigned) ((hc_dim + 255) / 256), grid_y), 256, 0, cs>>>(
++            h1, R_out, g_iv.c_stream[0], g_iv.c_stream[1], g_iv.c_stream[2], g_iv.c_stream[3],
++            n_embd, hc_dim, n_tok);
++    } else if (g_iv.mode == 1 || g_iv.mode == 2 || g_iv.mode == 3 || g_iv.mode == 4 || g_iv.mode == 7 || g_iv.mode == 8) {
+         adapt_intervene_elem_kernel<<<dim3((unsigned) ((hc_dim + 255) / 256), (unsigned) n_tok), 256, 0, cs>>>(
+             h0, h1, h2, R_out, g_iv.mode, g_iv.c_stream[0], g_iv.c_stream[1], g_iv.c_stream[2], g_iv.c_stream[3],
+             n_embd, hc, hc_dim);

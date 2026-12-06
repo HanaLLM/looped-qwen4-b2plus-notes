@@ -1,0 +1,110 @@
+{
+  "experiment_id": "h5_query_routing_and_b2plus_v1",
+  "date": "2026-12-06",
+  "hardware": {
+    "cpu": "AMD Ryzen 9 9950X3D",
+    "gpu": "NVIDIA GeForce RTX 5090 (32GB)",
+    "ram_gb": 128
+  },
+  "model": {
+    "name": "Qwen4-35B-A3B (T3 Looped Transformer, 16-layer Core)",
+    "base_model_repo": "unsloth/Qwen4-35B-A3B-GGUF",
+    "quantization": "UD-Q4_K_M (Strata 0.1.74 Q4 packed trunk + PLE shard)",
+    "loop_adapter": {
+      "source_repo": "sliderforthewin/Looped-Qwen4-35B-A3B",
+      "source_file": "ckpt_best_alesha_v3.safetensors",
+      "source_revision": "7b08957d6bf36562a825e3c248285c37f6c361b6",
+      "strata_format": "gated_workspace_v4",
+      "t_max": 3,
+      "cd_omega": 0.0
+    },
+    "strata_version": "0.1.74",
+    "weights_path": "<local_q4_weights_dir>",
+    "engine_worktree": "<strata_exp_worktree>",
+    "engine_branch": "exp/adaptive-loop",
+    "engine_binary": "build/q4_lite/strata.exe",
+    "runtime_flags": {
+      "mtp": false,
+      "vision": false,
+      "qlora": false,
+      "sampling": "greedy (temperature=0.0, top_k=1)",
+      "batch_size": 1,
+      "execution": "sequential single-query runs"
+    },
+    "engine_base_commit": "b8967f61e7260f4418e4b1678411fc547c271cbe",
+    "engine_patch_commit": "e72b58eb1d9c"
+  },
+  "dataset": {
+    "path": "queries.json",
+    "n_total": 210,
+    "n_solvable_b1_b2_b3": 201,
+    "n_all_wrong_b1_b2_b3": 9,
+    "domains": {
+      "qa_easy": 40,
+      "math_easy": 40,
+      "code_easy": 30,
+      "math_hard": 35,
+      "code_hard": 15,
+      "logic_hard": 20,
+      "aime2025": 30
+    },
+    "aime2025_reused_from": {
+      "B1": "eval/aime_B0.jsonl",
+      "B2": "eval/aime_B2.jsonl",
+      "B3": "eval/aime_B3.jsonl"
+    },
+    "aime2025_copyright_note": "Full AIME 2025 problem statements are omitted in public queries.json (ID and source reference only)."
+  },
+  "l11_features": {
+    "path": "data/l11_features.npz",
+    "hook_layer": "L11 (Prelude exit, before Core loop pass 1)",
+    "shapes": {
+      "h0_last": [
+        210,
+        4,
+        2048
+      ],
+      "h0_mean": [
+        210,
+        4,
+        2048
+      ]
+    },
+    "alignment_verified": "210/210 exact token-ID match"
+  },
+  "b2plus_config": {
+    "loop_passes": 2,
+    "intervention_mode": "E_stream_t2 (mode=10 in engine/src/kernels/cuda/loop_adapter.cu)",
+    "formula": "R_out[s] = h2[s] + c[s] * (h2[s] - h1[s]) at Coda entry (L28 input)",
+    "coefficients_c_s": [
+      -0.380894,
+      -0.435584,
+      -0.400372,
+      -0.216942
+    ],
+    "env_vars": {
+      "STRATA_ADAPT_INTERVENE": "E_stream_t2:-0.380894,-0.435584,-0.400372,-0.216942",
+      "STRATA_ADAPT_INTERVENE_PHASE": "both"
+    },
+    "gdn_cache_note": "Fixed 2-pass Core execution without token-level loop skipping; 4-parameter pullback applied once at Coda entry."
+  },
+  "artifacts": {
+    "report": "REPORT_H5_QUERY.md",
+    "results_json": "results_h5_query.json",
+    "plot_x_summary": "plots/x_summary_b2plus.png",
+    "plot_phase2_extrapolation": "plots/phase2_extrapolation_e_update.png",
+    "plot_pareto": "plots/h5_query_pareto.png",
+    "patch": "b2plus_e_stream_t2.patch",
+    "plot_auroc": "plots/h5_query_auroc.png",
+    "license": "LICENSE"
+  },
+  "excluded_raw_inputs_not_in_public_bundle": [
+    "eval/labels_B1.jsonl (original per-query raw run outputs; aggregated in results_h5_query.json)",
+    "eval/labels_B2.jsonl (original per-query raw run outputs; aggregated in results_h5_query.json)",
+    "eval/labels_B2plus.jsonl (original per-query raw run outputs; aggregated in results_h5_query.json)",
+    "eval/labels_B3.jsonl (original per-query raw run outputs; aggregated in results_h5_query.json)",
+    "data/l11_features.npz (10.5 MB L11 float32 feature dump used to fit/evaluate H5 probes)",
+    "data/prompt_token_ids.json (tokenized prompt IDs used for L11 alignment)"
+  ],
+  "license": "MIT"
+}
